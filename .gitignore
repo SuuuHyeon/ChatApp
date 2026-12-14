@@ -1,0 +1,10 @@
+# 로컬 전용: 기획서·설계 근거, 프로젝트 생성 전 받아둔 시안 이미지
+# 앞의 / 는 루트 폴더만 뜻한다 (frontend/src/assets 는 올라가야 함)
+/docs/
+/assets/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
